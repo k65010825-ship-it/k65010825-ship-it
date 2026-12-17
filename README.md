@@ -1,99 +1,104 @@
 <div align="center">
+  <p>
+    <code>🌐 English</code> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+  </p>
 
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=18&duration=2600&pause=100000&color=58A6FF&center=true&vCenter=true&width=640&height=34&lines=Hi%2C+I'm+Kanglin+Zhou.+AI+Agent+%26+Backend+Engineer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=18&duration=2600&pause=100000&color=0969DA&center=true&vCenter=true&width=640&height=34&lines=Hi%2C+I'm+Kanglin+Zhou.+AI+Agent+%26+Backend+Engineer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=18&duration=2600&pause=100000&color=0969DA&center=true&vCenter=true&width=640&height=34&lines=Hi%2C+I'm+Kanglin+Zhou.+AI+Agent+%26+Backend+Engineer" alt="Hi, I'm Kanglin Zhou. AI Agent & Backend Engineer" />
+  </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563eb,100:8b5cf6&amp;height=210&amp;section=header&amp;text=Kanglin%20Zhou&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;desc=Backend%20Engineering%20%C2%B7%20Systems%20Thinking&amp;descAlignY=72&amp;descSize=18" width="100%" alt="Kanglin Zhou — Backend Engineering · Systems Thinking" />
+  <p>
+    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="24" alt="wave" />
+    <b>Focused on AI Agent Systems &amp; High-Concurrency Backend — open to internship &amp; new-grad roles.</b>
+  </p>
 
-### 你好，我是 Kanglin Zhou
+  <p>
+    <b>📝 Blog: <a href="https://tech-blog-one-liart.vercel.app">tech-blog-one-liart.vercel.app</a> &nbsp;·&nbsp; 🔀 Open Source Log: <a href="./OpenSource.md">OpenSource.md</a> &nbsp;·&nbsp; 🌐 Live Demo: <a href="https://orbitdesk-amber.vercel.app/">OrbitDesk</a></b>
+  </p>
 
-**学习后端工程，关注系统设计中的取舍，同时探索 AI 应用。**
-
-<a href="https://github.com/k65010825-ship-it"><img src="https://img.shields.io/badge/GitHub-k65010825--ship--it-181717?style=flat-square&amp;logo=github" alt="GitHub" /></a>
-<img src="https://img.shields.io/badge/Focus-Backend%20Engineering-2563EB?style=flat-square" alt="Focus: Backend Engineering" />
-<img src="https://img.shields.io/badge/Exploring-AI%20Engineering-8B5CF6?style=flat-square" alt="Exploring: AI Engineering" />
-<br />
-<br />
-**个人博客平台**
-<br />
-<br />
-[![Blog](https://img.shields.io/badge/Blog-Jocelyn's%20Blog%20Platform-ff6b35?style=flat-square&logo=github&logoColor=white)](https://tech-blog-one-liart.vercel.app)
-<br />
-
+  <p>
+    <code>🎓 Fuzhou University · Software Engineering</code>
+    &nbsp;
+    <code>📍 Fuzhou, China</code>
+    &nbsp;
+    <code>⚡ TS · Java · Kotlin · Python</code>
+  </p>
 </div>
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### <img src="assets/about.svg" width="22" height="22" alt="" /> 关于我
+#### 🧩 Selected Projects
 
-- 从业务场景出发，学习如何划分职责、设计接口与组织数据。
-- 关注事务、一致性与并发控制，理解系统在异常情况下的行为。
-- 学习缓存、异步处理与性能分析，思考吞吐、延迟和复杂度之间的取舍。
-- 探索AI 应用开发，把模型能力与业务流程连接起来。
-- 通过项目和源码学习：提出问题、定位原因、动手实现、验证结果。
+> 🎯 Durable Agent runtimes, MCP tooling &amp; zero-oversell Java backends.
 
-### <img src="assets/architecture.svg" width="22" height="22" alt="" /> 工程视角
+- **[orbit-desk-agent](https://github.com/k65010825-ship-it/orbit-desk-agent)** -- `AI Agent Workspace` -- `TypeScript`  
+  Multi-surface runtime (Web / Electron / IM), SQLite checkpoint &amp; single-writer lock, Zero-Key HMAC proxy, CAS memory &amp; OTel · [Live Prototype ↗](https://orbitdesk-amber.vercel.app/)
+- **[antigravity-codex-bridge](https://github.com/k65010825-ship-it/antigravity-codex-bridge)** -- `MCP Orchestration` -- `Python · JS`  
+  Zero-dependency Gemini × Codex CLI MCP bridge with smart routing, L1–L3 rigor dial &amp; embedded pixel-art monitor
+- **[volunteer-flow](https://github.com/k65010825-ship-it/volunteer-flow)** -- `High-Concurrency Backend` -- `Java · Spring Boot`  
+  Zero-oversell event &amp; timed waitlist platform (`SELECT ... FOR UPDATE` + Kafka Transactional Outbox), Testcontainers &amp; k6 verified
+- **[model-gateway](https://github.com/k65010825-ship-it/model-gateway)** -- `LLM Reliability Gateway` -- `Java 17`  
+  Virtual-thread safe `Semaphore` concurrency, shared request deadline, 3-state circuit breaker, Prometheus &amp; ≥85% JaCoCo gate
+- 🚧 **[AI-self-evolving-simulated-interview](https://github.com/k65010825-ship-it/AI-self-evolving-simulated-interview)** -- `Building` -- `Bun · Electron · Hono`
 
-<img src="https://img.shields.io/badge/API%20Design-2563EB?style=flat-square" alt="接口设计" /> &nbsp;
-<img src="https://img.shields.io/badge/Data%20Consistency-4F46E5?style=flat-square" alt="数据一致性" /> &nbsp;
-<img src="https://img.shields.io/badge/Concurrency-7C3AED?style=flat-square" alt="并发控制" /> &nbsp;
-<img src="https://img.shields.io/badge/Reliability-0891B2?style=flat-square" alt="系统可靠性" />
+    </td>
+    <td width="50%" valign="top">
 
+#### 💻 Open Source Contributions
 
-**后端框架**
+> 🔀 [View Full PR Evidence &amp; Verification →](./OpenSource.md)
 
-<img src="https://img.shields.io/badge/Java-334155?style=flat-square" alt="Java" /> &nbsp;
-<img src="https://img.shields.io/badge/Spring%20Boot-475569?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" /> &nbsp;
-<img src="https://img.shields.io/badge/Spring%20Cloud-475569?style=flat-square&amp;logo=spring&amp;logoColor=white" alt="Spring Cloud" />
+- ⚡ **Contributor — [openchamber/openchamber](https://github.com/openchamber/openchamber)** [`#8696`](https://github.com/openchamber/openchamber/pull/8696) `Merged` `TS`  
+  Fixed negative usage-token schema loop causing `.unreadable-*` data loss &amp; cursor resets (`+248/-20`, 4 regression tests + live run)
+- ☕ **Contributor — [embabel/embabel-agent](https://github.com/embabel/embabel-agent)** [`#2282`](https://github.com/embabel/embabel-agent/pull/2282) `Merged · v1.5.5` `Kotlin`  
+  Added `FormBindingRequestSerializer` to preserve bound form payload, request ID &amp; timestamp across agent snapshot recovery (`+490/-4`, H2 JDBC)
+- 🛡️ **Contributor — [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield)** [`#1256`](https://github.com/Agent-Field/agentfield/pull/1256) `Merged` `Python · CI`  
+  Integrated Python SDK core modules into the patch-coverage CI gate with unified Cobertura XML &amp; baseline JSON output
 
+#### 🔍 Active PRs Under Review
 
-**数据与中间件**
+- **[Agent-Field/agentfield](https://github.com/Agent-Field/agentfield)** [`#1290`](https://github.com/Agent-Field/agentfield/pull/1290) `TS` `23/23 CI · 94% cov` — Raw-body fallback for OpenRouter `usage.cost` stripped by `@ai-sdk/openai`
+- **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** [`#30675`](https://github.com/google-gemini/gemini-cli/pull/30675) `TS` — Strip inherited `PSModulePath` when spawning PowerShell 5.1 from `pwsh` for Windows ACL checks
+- **[julep-ai/julep](https://github.com/julep-ai/julep)** [`#1638`](https://github.com/julep-ai/julep/pull/1638) `Python` — Scope HTTP/MCP tool idempotency keys per Temporal workflow run with replay-safe patching
+- **[PrefectHQ/marvin](https://github.com/PrefectHQ/marvin)** [`#1453`](https://github.com/PrefectHQ/marvin/pull/1453) `Python` — Resolve SQLite `threads` table concurrent initialization primary-key race condition
 
-<img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /> &nbsp;
-<img src="https://img.shields.io/badge/Redis-475569?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" /> &nbsp;
-<img src="https://img.shields.io/badge/Elasticsearch-475569?style=flat-square&amp;logo=elasticsearch&amp;logoColor=white" alt="Elasticsearch" /> &nbsp;
-<img src="https://img.shields.io/badge/Message%20Queue-475569?style=flat-square" alt="Message Queue (MQ)" />
+    </td>
+  </tr>
+</table>
 
+<table aria-label="GitHub activity">
+  <tr>
+    <td width="50%">
+      <img src="https://streak-stats.demolab.com?user=k65010825-ship-it&theme=tokyonight&hide_border=true&border_radius=4.5&background=1A1B27&stroke=292E42&ring=70A5FD&fire=70A5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDAE&sideLabels=38BDAE&dates=A9B1D6&card_width=408&card_height=240" width="100%" alt="GitHub Contribution Streak" />
+    </td>
+    <td width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=k65010825-ship-it&theme=tokyonight&utcOffset=8" width="100%" alt="Commits by Time of Day (UTC+8)" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k65010825-ship-it&theme=tokyonight" width="100%" alt="GitHub Profile Activity Details" />
+    </td>
+  </tr>
+</table>
 
-**AI 应用与 Agent**
-
-<img src="https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> &nbsp;
-<img src="https://img.shields.io/badge/React-0891B2?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" /> &nbsp;
-
-<img src="https://img.shields.io/badge/Agents-2563EB?style=flat-square" alt="Agents" /> &nbsp;
-<img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" /> &nbsp;
-<img src="https://img.shields.io/badge/Tool%20Calling-7C3AED?style=flat-square" alt="Tool Calling" />
-
-### <img src="assets/compass.svg" width="22" height="22" alt="" /> 持续深入
-
-| 方向                 | 关注的问题                                                 |
-| :------------------- | :--------------------------------------------------------- |
-| **接口与业务建模**   | 职责如何划分？接口如何表达业务约束？重试如何避免重复执行？ |
-| **数据与一致性**     | 事务边界如何确定？索引如何服务查询？缓存与数据库如何协调？ |
-| **并发与性能**       | 竞争发生在哪里？如何控制负载？如何定位延迟与吞吐瓶颈？     |
-| **可靠性与可观测性** | 超时与失败如何处理？日志与指标能否帮助解释系统行为？       |
-| **AI 应用**          | 如何保证模型输出可靠？如何评估效果与成本？         |
-
-围绕后端服务、数据与中间件、AI 应用持续实践，在具体场景中理解这些工程问题。
-
-### <img src="assets/process.svg" width="22" height="22" alt="" /> 我的学习方式
-
-```text
-一个真实场景 → 理解背后的原理 → 写出可运行的实现 → 验证结果
-```
-
-比起只记住结论，我更希望能够解释：为什么这样设计、什么时候会失效、失效了该怎么办，以及技术应该如何取舍。
-
----
+<!--
+🐍 Optional Contribution Snake:
+Push .github/workflows/snake.yml and run it once in GitHub Actions, then uncomment below:
 
 <div align="center">
-
-
-**保持好奇，认真构建。**
-
-Thanks for visiting · 欢迎交流与一起学习
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563eb,100:8b5cf6&amp;height=100&amp;section=footer" width="100%" alt="Blue and purple wave footer" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k65010825-ship-it/k65010825-ship-it/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k65010825-ship-it/k65010825-ship-it/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/k65010825-ship-it/k65010825-ship-it/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+  </picture>
 </div>
+-->
 
-
-
+<div align="center">
+  <sub>Build with curiosity, verify with rigor.</sub>
+</div>
