@@ -68,20 +68,20 @@
 
     </td>
   </tr>
-</table>
-
-<table aria-label="GitHub 活跃度面板">
   <tr>
-    <td width="50%">
-      <img src="https://streak-stats.demolab.com?user=k65010825-ship-it&locale=zh_Hans&theme=tokyonight&hide_border=true&border_radius=4.5&background=1A1B27&stroke=292E42&ring=70A5FD&fire=70A5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDAE&sideLabels=38BDAE&dates=A9B1D6&card_width=408&card_height=240" width="100%" alt="GitHub 连续提交统计" />
+    <td width="50%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=k65010825-ship-it&locale=zh_Hans&hide_border=true&border_radius=4.5&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&card_width=408&card_height=240" />
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=k65010825-ship-it&locale=zh_Hans&hide_border=true&border_radius=4.5&background=FFFFFF&stroke=D8DEE4&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=59636E&dates=59636E&card_width=408&card_height=240" />
+        <img src="https://streak-stats.demolab.com?user=k65010825-ship-it&locale=zh_Hans&hide_border=true&border_radius=4.5&background=FFFFFF&stroke=D8DEE4&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=59636E&dates=59636E&card_width=408&card_height=240" width="100%" alt="GitHub 连续提交统计" />
+      </picture>
     </td>
-    <td width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=k65010825-ship-it&theme=tokyonight&utcOffset=8" width="100%" alt="编码活跃时段 (UTC+8)" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k65010825-ship-it&theme=tokyonight" width="100%" alt="GitHub 年度提交概览" />
+    <td width="50%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=k65010825-ship-it&theme=github_dark&utcOffset=8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=k65010825-ship-it&theme=github&utcOffset=8" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=k65010825-ship-it&theme=github&utcOffset=8" width="100%" alt="编码活跃时段 (UTC+8)" />
+      </picture>
     </td>
   </tr>
 </table>
